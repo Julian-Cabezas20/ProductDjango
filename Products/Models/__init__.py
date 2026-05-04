@@ -1,0 +1,1 @@
+from Products.Models.Product import Product
