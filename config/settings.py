@@ -19,6 +19,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     'rest_framework',
+    'graphene_django',
     'Products.apps.ProductsConfig',
 ]
 
@@ -53,6 +54,9 @@ TEMPLATES = [
     },
 ]
 
+GRAPHENE = {
+    'SCHEMA': 'config.schema.schema'
+}
 
 WSGI_APPLICATION = 'config.wsgi.application'
 
